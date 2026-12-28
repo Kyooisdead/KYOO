@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>kyoo⚡</title>
+    <link rel="icon" href="images/ICON.jpg">
+    <link rel="stylesheet" href="CSS/style.css">
+    <style>
+      @font-face {
+        font-family: "TokyoMatcha";
+        src: url("fonts/Tokyo Matcha.ttf");
+      }
+
+      h1 {
+        font-family: "TokyoMatcha", cursive;
+        font-weight: normal;
+        font-size: 60px;
+      }
+    </style>
+  </head>
+  <body>
+
+    <div id="boot-overlay">
+      <button id="power-btn">[ ⚡ POWER ON ]</button>
+    </div>
+
+    <div class="crt-shutter top-shutter"></div>
+    <div class="crt-shutter bottom-shutter"></div>
+    <div class="crt-flash"></div>
+
+    <div class="crt-screen">
+      <h1>Kyo</h1>
+
+      <div class="profile-row">
+        <div class="avatar-box">
+          <div class="box-top">hanni.jpg</div>
+          <div class="avatar-frame">
+            <img src="images/ICON.jpg" alt="Kyo Icon">
+          </div>
+        </div>
+
+        <div class="text-box">
+          <div class="box-top">Kyo ⚡</div>
+          <div class="box-content">
+            <p class="doom-quote">&gt; the end of the world<span class="blink-cursor">_</span></p>
+            <div class="lyrics-block">
+              <p class="lyrics-text">
+                "Why does the sun go on shining?<br>
+                Why does the sea rush to shore?<br>
+                Don't they know it's the end of the world?<br>
+                'Cause you don't love me any more"
+              </p>
+              <span class="lyrics-author">- sienna spiro</span>
+            </div>
+
+            <!-- PLAYER DE MÚSICA RETRÔ -->
+            <div class="music-player">
+              <audio id="bg-music" src="musics/MUSIC.mp3" loop></audio>
+              <button id="music-btn" class="retro-btn">[ ▶ PLAY ]</button>
+              <span id="music-status" class="track-name">MUSIC.MP3 // STOPPED</span>
+              <input type="range" id="volume-slider" min="0" max="1" step="0.05" value="0.5" title="Volume">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="socials-row">
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="exe-box">
+          <div class="box-top">
+            <span>instagram.exe</span>
+            <span class="win-btn">[X]</span>
+          </div>
+          <div class="exe-content">
+            <span class="exe-icon">📷</span>
+            <div class="exe-info">
+              <span class="exe-handle">@kyo_isdead</span>
+              <span class="exe-action">&gt; RUN PROGRAM</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://twitch.tv" target="_blank" rel="noopener noreferrer" class="exe-box">
+          <div class="box-top">
+            <span>twitch.exe</span>
+            <span class="win-btn">[X]</span>
+          </div>
+          <div class="exe-content">
+            <span class="exe-icon">👾</span>
+            <div class="exe-info">
+              <span class="exe-handle">kyo_isdead</span>
+              <span class="exe-action">&gt; RUN PROGRAM</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="exe-box">
+          <div class="box-top">
+            <span>youtube.exe</span>
+            <span class="win-btn">[X]</span>
+          </div>
+          <div class="exe-content">
+            <span class="exe-icon">▶</span>
+            <div class="exe-info">
+              <span class="exe-handle">@Kyoo_isdead</span>
+              <span class="exe-action">&gt; RUN PROGRAM</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="exe-box">
+          <div class="box-top">
+            <span>tiktok.exe</span>
+            <span class="win-btn">[X]</span>
+          </div>
+          <div class="exe-content">
+            <span class="exe-icon">⚡</span>
+            <div class="exe-info">
+              <span class="exe-handle">@kyoo_isdead</span>
+              <span class="exe-action">&gt; RUN PROGRAM</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <div class="vhs-tracking"></div>
+    <canvas id="crt-overlay-canvas"></canvas>
+
+    <script src="JS/script.js"></script>
+  </body>
+</html>
